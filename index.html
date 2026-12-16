@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الشامل | للفتاة المذاكرة</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7f6;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+        header {
+            background: linear-gradient(135deg, #2b5876, #4e4376);
+            color: white;
+            text-align: center;
+            padding: 30px 15px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+        header p {
+            margin: 8px 0 0;
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 0 15px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: white;
+            border-radius: 12px;
+            padding: 25px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            text-align: center;
+            transition: transform 0.2s;
+            cursor: pointer;
+            border-top: 5px solid #4e4376;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        .card h3 {
+            color: #2b5876;
+            margin-top: 0;
+        }
+        .card p {
+            color: #666;
+            font-size: 0.95em;
+            line-height: 1.5;
+        }
+        .btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 20px;
+            background-color: #4e4376;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>تطبيق الشامل</h1>
+    <p>للفتاة المذاكرة - رفيقك الذكي للتفوق الدراسي</p>
+</header>
+
+<div class="container">
+    <div class="grid">
+        <div class="card">
+            <h3>📝 الملخص الذكي</h3>
+            <p>لخّص أي درس أو نص طويل إلى نقاط مرتبة وسهلة الحفظ في ثوانٍ.</p>
+            <a href="#summary" class="btn">ابدأ التلخيص</a>
+        </div>
+
+        <div class="card">
+            <h3>🎯 محاكي اختبارات المعلم</h3>
+            <p>أنشئ اختبارات تحاكي أسلوب معلمك (خيارات، مقالي، علل، فسّر).</p>
+            <a href="#quiz" class="btn">اصنع اختبارك</a>
+        </div>
+
+        <div class="card">
+            <h3>📊 مُعدّ الشرح والعروض</h3>
+            <p>حوّل درسك إلى شرائح عرض PowerPoint وشرح تفاعلي كأنك المعلم.</p>
+            <a href="#slides" class="btn">جهّز العرض</a>
+        </div>
+
+        <div class="card">
+            <h3>📚 موسوعة الحلول الشاملة</h3>
+            <p>حلول وشروحات لجميع المواد من الأول الابتدائي حتى الثالث الثانوي.</p>
+            <a href="#solutions" class="btn">ابحث عن حل</a>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
